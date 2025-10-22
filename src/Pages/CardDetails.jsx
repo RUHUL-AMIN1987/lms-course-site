@@ -19,14 +19,15 @@ const CardDetails = () => {
   return (
     <div className="container mx-auto bg-gray-50 flex justify-center py-10">
       <div className="container mx-auto bg-white shadow-lg rounded-2xl p-6">
+        <h1 className="text-5xl font-bold mb-3 text-primary">
+          {product.skillName}
+        </h1>
         <img
           src={product.image}
           alt={product.skillName}
           className="w-full h-[650px] object-cover rounded-xl mb-6"
         />
-        <h1 className="text-3xl font-bold mb-3 text-primary">
-          {product.skillName}
-        </h1>
+        
         <p className="text-lg text-gray-700 mb-2">
           <span className="font-semibold">Provider:</span> {product.providerName}
         </p>
