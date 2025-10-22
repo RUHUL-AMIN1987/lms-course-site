@@ -1,0 +1,45 @@
+import { createBrowserRouter } from "react-router";
+import Layout from "../Layout/Layout";
+import Home from "../Pages/Home";
+import Wishless from "../Pages/Wishless";
+import Login from "../Pages/Login";
+import Registration from "../Pages/Registration";
+import Products from "../Pages/Products";
+import CardDetails from "../Pages/CardDetails";
+
+
+const router = createBrowserRouter([
+    {
+        path:"/",
+        element:<Layout></Layout>,
+        children:[
+            {
+                index:true,
+                Component:Home,
+            },
+            {
+                path:"wishless",
+                Component:Wishless,
+            },
+            {
+                path:"login",
+                Component:Login,
+            },
+            {
+                path:"registration",
+                Component:Registration,
+            },
+            {
+                path:"products",
+                Component:Products,
+
+            },
+            {
+                path:"card-details/:id",
+                Component:CardDetails,
+                loader:()=>fetch('/Skill.json'),
+            },
+        ]
+    },
+]);
+export default router;

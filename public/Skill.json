@@ -1,0 +1,98 @@
+[
+  {
+    "skillId": 1,
+    "skillName": "Beginner Guitar Lessons",
+    "providerName": "Academic English",
+    "providerEmail": "alex@skillswap.com",
+    "price": 20,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Welcome to Beginner Guitar Lessons with Alex Martin! This course is designed for complete beginners who have always wanted to play the guitar but never knew where to start. Over the course of these lessons, you will learn the fundamental skills required to play the acoustic guitar confidently. Starting with understanding the anatomy of the guitar, proper hand positioning, and tuning techniques, Alex guides you step by step through the basics. You will learn open chords, strumming patterns, and simple melodies that form the foundation of countless songs. Each lesson includes practice exercises designed to reinforce muscle memory and develop finger strength and dexterity. By the end of this course, you will be able to play several simple songs from start to finish, understand basic chord progressions, and read simple guitar tablature. Additionally, Alex shares tips for effective practice routines, maintaining your instrument, and building the confidence to play in front of others. The course is interactive, allowing you to ask questions and receive personalized feedback. Whether your goal is to accompany yourself while singing, join a band, or simply enjoy the joy of playing music, this course sets you on a solid path toward guitar mastery. The course also touches on music theory basics, including scales, rhythm, and timing, to give you a comprehensive understanding of the instrument. Emphasis is placed on consistent, structured practice, and students are encouraged to record themselves to monitor progress. This is more than just learning chords; it’s about developing a lifelong skill and appreciation for music. With clear instructions, video demonstrations, and step-by-step guidance, Beginner Guitar Lessons makes learning guitar accessible, enjoyable, and rewarding. Whether you have a few minutes a day or several hours a week, you can progress at your own pace and see measurable improvement. Join this course today and start your journey into the world of music, discover the satisfaction of creating your own melodies, and experience the joy of expressing yourself through the guitar.",
+    "image": "https://esmarts.qodeinteractive.com/wp-content/uploads/2017/10/course-img-1.jpg",
+    "category": "Music"
+  },
+  {
+    "skillId": 2,
+    "skillName": "PC Systems",
+    "providerName": "Sara Hossain",
+    "providerEmail": "sara@skillswap.com",
+    "price": 10,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Join Spoken English Practice with Sara Hossain, designed for non-native speakers who want to improve their conversational English skills. This comprehensive course emphasizes practical speaking and listening skills, enabling learners to communicate confidently in everyday situations. Each session focuses on common scenarios such as introductions, ordering at a restaurant, making small talk, giving opinions, and participating in discussions. Sara provides tips on pronunciation, intonation, and stress patterns to help learners sound natural and be easily understood. The course also covers grammar essentials in context, ensuring that students can construct accurate sentences without feeling overwhelmed. Interactive exercises, including role-plays, dialogues, and discussion prompts, encourage active participation and build real-life conversational confidence. By the end of this program, learners will be able to speak more fluently, understand native speakers more clearly, and express themselves effectively in both social and professional settings. Sara integrates listening exercises from movies, podcasts, and everyday conversations, helping learners tune their ears to natural speech patterns and idiomatic expressions. Feedback is personalized, highlighting strengths and areas for improvement, and learners are encouraged to practice outside class using suggested activities and recordings. This course not only improves language proficiency but also fosters cultural understanding, giving learners insight into how English is used in different contexts. Whether preparing for travel, work, or social interactions, Spoken English Practice equips learners with the confidence, vocabulary, and skills needed to navigate real-life conversations successfully. Through consistent practice, motivation, and structured lessons, learners develop a natural flow in speaking, minimize hesitation, and gain a deeper appreciation for the English language. Join Sara’s sessions and start speaking English confidently, making meaningful connections, and unlocking new personal and professional opportunities.",
+    "image": "https://esmarts.qodeinteractive.com/wp-content/uploads/2017/10/course-img-3.jpg",
+    "category": "Language"
+  },
+  {
+    "skillId": 3,
+    "skillName": "Python Programming ",
+    "providerName": "John Doe",
+    "providerEmail": "john@skillswap.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Python Programming for Beginners with John Doe is a hands-on course for anyone looking to start coding from scratch. Python is one of the most popular and versatile programming languages today, and this course covers everything a beginner needs to begin developing their own projects. Starting with installation and setup, learners are guided through Python syntax, variables, data types, and control structures like loops and conditionals. The course emphasizes practical coding exercises to reinforce understanding, including building small programs, performing calculations, and handling user input. Students will learn about functions, modules, and error handling, developing skills to structure their code efficiently. John also introduces basic object-oriented programming concepts, such as classes and objects, allowing learners to understand fundamental programming principles. Each lesson includes mini-projects that gradually increase in complexity, such as creating a simple calculator, a text-based game, or a basic data analysis tool. Students also gain experience with Python libraries for tasks like file manipulation, web requests, and data visualization. Emphasis is placed on writing clean, readable, and maintainable code, following best practices. By the end of the course, learners will have the confidence to tackle more advanced topics, contribute to small projects, and explore the vast ecosystem of Python applications, including web development, automation, and data science. John provides guidance on problem-solving strategies, debugging, and logical thinking, equipping students with a strong foundation to continue learning independently. With interactive lessons, quizzes, and exercises, Python Programming for Beginners is an accessible, engaging, and comprehensive starting point for anyone interested in coding.",
+    "image": "https://esmarts.qodeinteractive.com/wp-content/uploads/2017/10/course-img-4.jpg",
+    "category": "Programming"
+  },
+  {
+    "skillId": 4,
+    "skillName": "Italian Cooking Essentials",
+    "providerName": "Maria Rossi",
+    "providerEmail": "maria@skillswap.com",
+    "price": 30,
+    "rating": 4.7,
+    "slotsAvailable": 6,
+    "description": "Italian Cooking Essentials with Maria Rossi is a culinary course designed for food enthusiasts who want to master authentic Italian cooking techniques. The course covers a variety of classic Italian dishes, from fresh pasta and risotto to sauces, soups, and desserts. Learners are guided step by step through ingredient selection, preparation techniques, and cooking methods that ensure flavorful and visually appealing meals. Emphasis is placed on understanding the principles of Italian cuisine, including balancing flavors, using seasonal ingredients, and combining textures for a satisfying dining experience. Maria provides detailed demonstrations on kneading dough, making fresh pasta, and creating sauces from scratch, giving students the confidence to replicate dishes at home. Each lesson includes tips for plating, presentation, and pairing meals with wines or beverages. The course also explores regional Italian dishes, highlighting the diversity and richness of Italy’s culinary heritage. Students are encouraged to experiment creatively while following traditional recipes, fostering both skill development and culinary intuition. By the end of the course, learners will be able to prepare complete Italian meals, impress family and friends, and gain an appreciation for the culture and history behind each dish. Practical exercises, guided recipes, and step-by-step video demonstrations make the learning experience engaging and interactive. Italian Cooking Essentials equips students with the knowledge and confidence to cook like a professional, enhance their kitchen skills, and develop a lifelong passion for Italian cuisine. This course is suitable for beginners as well as home cooks looking to elevate their culinary repertoire.",
+    "image": "https://esmarts.qodeinteractive.com/wp-content/uploads/2017/10/course-img-5.jpg",
+    "category": "Cooking"
+  },
+  {
+    "skillId": 5,
+    "skillName": "Photography Masterclass",
+    "providerName": "Liam Nguyen",
+    "providerEmail": "liam@skillswap.com",
+    "price": 40,
+    "rating": 4.9,
+    "slotsAvailable": 5,
+    "description": "Photography Masterclass with Liam Nguyen is a comprehensive course for aspiring photographers who want to take their skills to the next level. The course covers essential topics such as camera settings, composition, lighting, portrait and landscape photography, and post-processing techniques. Learners gain hands-on experience with DSLR and mirrorless cameras, understanding how to control exposure, focus, and depth of field to achieve stunning images. Liam emphasizes creative expression, encouraging students to explore different styles, perspectives, and techniques to develop a personal photography voice. Each lesson includes practical assignments that challenge students to apply concepts learned in real-world scenarios, from urban street photography to nature landscapes. Post-processing modules introduce editing software, color correction, retouching, and enhancing images while maintaining natural aesthetics. The course also includes guidance on building a portfolio, presenting work professionally, and sharing images on social platforms. By the end of the course, students will have developed both technical proficiency and artistic sensibility, able to capture compelling photographs in a variety of settings. Liam provides personalized feedback, critiques assignments, and shares professional tips gained from years of experience. Photography Masterclass is ideal for beginners, hobbyists, and intermediate photographers looking to refine their skills, gain confidence, and unlock their creative potential. Students emerge with a strong foundation in photography, ready to pursue further specialization or professional opportunities in the field.",
+    "image": "https://esmarts.qodeinteractive.com/wp-content/uploads/2017/10/course-img-13.jpg",
+    "category": "Photography"
+  },
+  {
+    "skillId": 6,
+    "skillName": "Yoga for Mind and Body",
+    "providerName": "Anita Patel",
+    "providerEmail": "anita@skillswap.com",
+    "price": 15,
+    "rating": 4.8,
+    "slotsAvailable": 10,
+    "description": "Yoga for Mind and Body with Anita Patel is a holistic course designed to enhance flexibility, strength, and mental well-being. Suitable for beginners and intermediate practitioners, this course explores foundational yoga poses, breathing techniques, and mindfulness exercises that promote physical health and relaxation. Each session includes guided sequences that focus on posture alignment, core engagement, and smooth transitions between poses. Anita emphasizes the integration of breath and movement to reduce stress, improve circulation, and cultivate balance. In addition to physical practice, the course introduces meditation and mindfulness techniques to calm the mind, increase focus, and foster emotional resilience. Students learn how to adapt poses safely to their abilities, prevent injuries, and gradually build strength and flexibility. The course also covers lifestyle tips, nutrition insights, and techniques for incorporating yoga into daily routines for long-term well-being. By the end of the program, participants will experience improved posture, increased energy, reduced tension, and a deeper sense of inner calm. The sessions are designed to be engaging, accessible, and adaptable, whether practicing at home or in a studio setting. Anita provides guidance on setting personal goals, tracking progress, and maintaining motivation. Yoga for Mind and Body offers a comprehensive, approachable path to improved physical fitness, mental clarity, and overall wellness.",
+    "image":"https://esmarts.qodeinteractive.com/wp-content/uploads/2017/10/course-img-4.jpg",
+    "category": "Fitness"
+  },
+  {
+    "skillId": 7,
+    "skillName": "Digital Graphic Design",
+    "providerName": "Emily Chen",
+    "providerEmail": "emily@skillswap.com",
+    "price": 35,
+    "rating": 4.7,
+    "slotsAvailable": 4,
+    "description": "Digital Graphic Design with Emily Chen is a practical course aimed at beginners and intermediate learners interested in creating visually compelling digital content. The course covers design fundamentals, including color theory, typography, layout composition, and visual hierarchy. Learners are introduced to industry-standard software tools for graphic design, such as Adobe Photoshop, Illustrator, and Canva, with step-by-step tutorials to create professional-quality visuals. Projects range from social media graphics, website elements, and posters to branding materials and infographics. Emily emphasizes creative problem-solving, design thinking, and developing a consistent visual style. Students receive guidance on workflow efficiency, file organization, and preparing designs for digital and print platforms. Lessons include constructive feedback, examples of real-world applications, and exercises to strengthen technical and artistic skills. By the end of the course, learners will be able to create polished designs independently, understand design principles, and apply them to diverse projects. This course empowers learners to communicate effectively through visual media, build a design portfolio, and explore freelance or professional opportunities in the digital design industry. Digital Graphic Design provides the tools, techniques, and confidence needed to succeed in creating engaging visual content for personal, professional, or commercial purposes.",
+    "image": "https://esmarts.qodeinteractive.com/wp-content/uploads/2017/10/course-img-18.jpg",
+    "category": "Design"
+  },
+  {
+    "skillId": 8,
+    "skillName": "Beginner Photography",
+    "providerName": "Rajiv Kumar",
+    "providerEmail": "rajiv@skillswap.com",
+    "price": 12,
+    "rating": 4.6,
+    "slotsAvailable": 8,
+    "description": "Beginner Photography with Smartphones with Rajiv Kumar is a course tailored for those who want to take high-quality photos using their mobile devices. The course covers camera settings, lighting techniques, composition principles, and editing apps to enhance images. Learners will practice capturing portraits, landscapes, food, and everyday life, understanding how to make the most of smartphone capabilities. Rajiv teaches techniques such as framing, perspective, rule of thirds, leading lines, and color balance to improve photo aesthetics. Lessons include practical exercises to develop observation skills, creativity, and attention to detail. Students are also introduced to basic photo editing using apps for cropping, color correction, filters, and retouching to create professional-looking results. The course provides tips for social media sharing, storytelling through images, and building a personal photo portfolio. By the end of this program, learners will gain confidence in capturing memorable moments, develop an eye for composition, and be able to produce visually appealing images using just a smartphone. The course is interactive, with opportunities for feedback, challenges, and creative projects that encourage students to experiment and refine their style. Beginner Photography with Smartphones equips students with practical skills and techniques to maximize their mobile photography, turning everyday moments into captivating images and fostering a lifelong passion for visual storytelling.",
+    "image": "https://esmarts.qodeinteractive.com/wp-content/uploads/2017/10/course-img-14-1.jpg",
+    "category": "Photography"
+  }
+]
