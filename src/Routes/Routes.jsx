@@ -6,6 +6,7 @@ import Login from "../Pages/Login";
 import Registration from "../Pages/Registration";
 import Products from "../Pages/Products";
 import CardDetails from "../Pages/CardDetails";
+import MyProfile from "../Pages/MyProfile";
 
 
 const router = createBrowserRouter([
@@ -32,6 +33,10 @@ const router = createBrowserRouter([
             {
                 path:"products",
                 Component:Products,
+            },
+            {
+                path:"my-profile",
+                Component:MyProfile,
             },
             {
                 path:"card-details",

@@ -5,8 +5,8 @@ import { Link } from 'react-router';
 const Header = () => {
     const Links = (
                     <>
-                    <li className='text-white'><a>Home</a></li>
-                    <li className='text-white'><a>My Profile</a></li>
+                        <Link to={'/'} className='text-white pr-5'><a>Home</a></Link>
+                        <Link to={'my-profile'} className='text-white'><a>My Profile</a></Link>
                     </>
                 );
     return (

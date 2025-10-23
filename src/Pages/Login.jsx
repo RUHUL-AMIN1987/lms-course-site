@@ -19,7 +19,7 @@ const Login = () => {
             console.log(res);
             setUser(res.user);
             toast.success('Login Successfully');
-            navigate('/')
+            navigate('/my-profile')
         })
         .catch((err) =>{
             console.log(err);
