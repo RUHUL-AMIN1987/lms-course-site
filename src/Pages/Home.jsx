@@ -1,6 +1,8 @@
 import React from 'react';
 import Hero from '../component/Hero';
 import Products from './Products';
+import Tutors from './Tutors';
+import BestTutois from './BestTutois';
 
 const Home = () => {
     return (
@@ -45,6 +47,8 @@ const Home = () => {
             </div>
             <Hero></Hero>
             <Products></Products>
+            <Tutors></Tutors>
+            <BestTutois></BestTutois>
         </div>
     );
 };

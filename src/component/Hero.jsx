@@ -1,10 +1,17 @@
 import React from 'react';
+import toast from 'react-hot-toast';
 
+
+
+
+const handleStarted = () =>{
+    toast.success('Thanks for Get Started')
+}
 const Hero = () => {
     return (
     <>
         <div>
-            <div className="container mx-auto flex flex-col lg:flex-row-reverse items-center justify-center gap-6 p-6 bg-cyan-100 shadow-lg">
+            <div className="container mx-auto mt-20 flex flex-col lg:flex-row-reverse items-center justify-center gap-6 p-6 bg-cyan-100 shadow-lg">
                 {/* Image Section */}
                 <div className="flex-1 w-full">
                     <img
@@ -21,7 +28,7 @@ const Hero = () => {
                     Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda excepturi exercitationem quasi.
                     In deleniti eaque aut repudiandae et a id nisi.
                     </p>
-                    <button className="btn btn-primary">Get Started</button>
+                    <button onClick={handleStarted} className="btn btn-primary">Get Started</button>
                 </div>
             </div>
         </div>

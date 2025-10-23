@@ -1,5 +1,6 @@
 
 import React, { useEffect, useState } from 'react';
+import toast from 'react-hot-toast';
 import { useLoaderData, useParams } from 'react-router';
 
 const CardDetails = () => {
@@ -14,7 +15,10 @@ const CardDetails = () => {
 
   if (!product) {
     return <div className="text-center py-10">Loading...</div>;
-  }
+  };
+  const handleEnroll = () => {
+    toast.success("You have successfully enrolled!");
+  };
 
   return (
     <div className="container mx-auto bg-gray-50 flex justify-center py-10">
@@ -52,7 +56,7 @@ const CardDetails = () => {
         </p>
 
         <div className="mt-6 flex justify-center">
-          <button className="btn btn-primary px-8">Enroll Now</button>
+          <button onClick={handleEnroll} className="btn btn-primary px-8">Enroll Now</button>
         </div>
       </div>
     </div>

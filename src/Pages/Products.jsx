@@ -52,7 +52,7 @@ const Products = () => {
 
   return (
     <>
-          <h1 className="py-4 text-center text-4xl md:text-5xl font-bold text-primary">
+          <h1 className="mt-20 py-4 text-center text-4xl md:text-5xl font-bold text-primary">
             Popular Online Courses
           </h1>
       <p className="py-2 sm:py-4 text-center px-4 text-base md:text-lg">
