@@ -60,10 +60,10 @@ const Products = () => {
           Vivamus ipsum neque, facilisis vel mollis vitae, mollis nec ante. <br className="hidden sm:block" />
           Quisque aliquam dictum condim.
       </p>
-      <div className="container mx-auto px-2 sm:px-4 py-6">
+      <div className="container mx-auto px-2 sm:px-4 py-6 ">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
           {products.map((product) => (
-            <div key={product.id} className="border rounded-lg shadow p-4 flex flex-col items-center text-center hover:shadow-lg transition-shadow">
+            <div key={product.id} className="border rounded-lg border-[#33d2c8] shadow p-4 flex flex-col items-center text-center hover:shadow-lg transition-shadow ">
               <img
                 src={product.image}
                 alt={product.skillName}

@@ -2,8 +2,13 @@ import React from 'react';
 import img1 from '../assets/img-13.jpg'; // Replace with actual image paths
 import img2 from '../assets/img-14-1.jpg';
 import img3 from '../assets/img-4.jpg';
+import toast from 'react-hot-toast';
 
-const Tutors = ({ handleTutors }) => {
+
+const handleTutors = () =>{
+  toast.success('Thanks For Our Site Visit');
+};
+const Tutors = () => {
 
   return (
     <div className="mt-20 bg-amber-50 py-10">

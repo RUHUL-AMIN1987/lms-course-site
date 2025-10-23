@@ -17,11 +17,17 @@ const ContactUs = () => {
     >
         <div className="flex flex-col py-10 items-center justify-center md:flex-row w-full ">
             {/* Left Side: Title */}
-            <div className=" flex items-center justify-center md:justify-start">
-            <h1 className="text-5xl font-bold text-primary text-center md:text-left">
-                Contact Us
-            </h1>
+            <div className="flex flex-col items-center justify-center md:items-start md:justify-start">
+                <h1 className="text-5xl font-bold text-primary text-center md:text-left">
+                    Contact Us
+                </h1>
+                <p className="text-center md:text-left mt-3 text-gray-600 max-w-xl">
+                    Your feedback matters to us! Reach out 
+                    for any questions, suggestions, or support — we’ll
+                    make sure you get the best help possible.
+                </p>
             </div>
+
 
             {/* Right Side: Form */}
             <div className=" flex justify-center md:justify-end mt-8 md:mt-0">
