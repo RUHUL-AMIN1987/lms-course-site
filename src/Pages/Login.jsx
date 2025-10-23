@@ -1,13 +1,14 @@
 import { signInWithEmailAndPassword, signOut } from 'firebase/auth';
 import React, { useState } from 'react';
 import { FaEye, FaRegEyeSlash } from 'react-icons/fa';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import { auth } from '../component/Firebess.init';
 import toast from 'react-hot-toast';
 
 const Login = () => {
     const [user, setUser] = useState({});
     const [show, setShow] = useState(false);
+    const navigate = useNavigate();
     const handleLogin = (e) =>{
         e.preventDefault();
         const email = e.target.email.value;
@@ -18,6 +19,7 @@ const Login = () => {
             console.log(res);
             setUser(res.user);
             toast.success('Login Successfully');
+            navigate('/')
         })
         .catch((err) =>{
             console.log(err);

@@ -32,7 +32,10 @@ const router = createBrowserRouter([
             {
                 path:"products",
                 Component:Products,
-
+            },
+            {
+                path:"card-details",
+                Component:CardDetails,
             },
             {
                 path:"card-details/:id",
