@@ -1,41 +1,64 @@
-import { signInWithEmailAndPassword, signOut } from 'firebase/auth';
+import { GoogleAuthProvider, signInWithEmailAndPassword, signInWithPopup, signOut } from 'firebase/auth';
 import React, { useState } from 'react';
 import { FaEye, FaRegEyeSlash } from 'react-icons/fa';
 import { Link, useNavigate } from 'react-router';
 import { auth } from '../component/Firebess.init';
 import toast from 'react-hot-toast';
+import { RiGoogleLine } from 'react-icons/ri';
+
+
+
+const googleSignIn = new GoogleAuthProvider();
 
 const Login = () => {
-    const [user, setUser] = useState({});
+    const [user, setUser] = useState(null);
     const [show, setShow] = useState(false);
     const navigate = useNavigate();
+    const [loading, setLoading] = useState(false);
     const handleLogin = (e) =>{
         e.preventDefault();
         const email = e.target.email.value;
         const password = e.target.password.value;
         console.log(email, password);
+        setLoading(true);
         signInWithEmailAndPassword(auth, email, password)
         .then((res) =>{
             console.log(res);
             setUser(res.user);
             toast.success('Login Successfully');
-            navigate('/my-profile')
+            // navigate('/my-profile')
         })
         .catch((err) =>{
             console.log(err);
             toast.error(err.message);
         })
+        .finally(() => setLoading(false));
     };
     const handleSignOut = () =>{
+        setLoading(true);
         signOut(auth)
         .then(()=>{
             toast.success('Sign Out Successful');
-            setUser();
+            setUser(null);
         })
         .catch((e)=>{
             toast.error(e.message);
         })
-    }
+        .finally(() => setLoading(false));
+    };
+    const handleGoogleSignIn = () => {
+    signInWithPopup(auth, googleSignIn)
+        .then((result) => {
+        const loggedUser = result.user;
+        setUser(loggedUser);
+        toast.success('Sign-in successful');
+        // navigate('/my-profile');
+        })
+        .catch((e) => {
+        toast.error(e.message);
+        });
+       
+    };
     console.log(user);
     return ( 
         <div>
@@ -75,7 +98,13 @@ const Login = () => {
                             </div>
                             <div><a className="link link-hover">Forgot password?</a></div>
                             <button className="btn btn-neutral mt-4">Login</button>
-                            <button className='btn mt-2'>Continue With Google</button>
+                             <button
+                                type="button"
+                                onClick={handleGoogleSignIn}
+                                className="btn mt-2"
+                                >
+                                <RiGoogleLine /> Continue With Google
+                            </button>
                             <p className='font-semibold text-center pt-5'>Don't have a Account? { " "}  
                                 <Link className='text-red-400 hover:underline ' to="/registration">Register</Link></p>
                         </fieldset>
