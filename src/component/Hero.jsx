@@ -24,9 +24,14 @@ const Hero = () => {
                 {/* Text Section */}
                 <div className="flex-1 w-full flex flex-col items-center justify-center text-center space-y-4">
                     <h1 className="text-5xl font-bold text-primary">Short and Clean!</h1>
-                    <p className="text-base text-gray-600 max-w-md">
+                    {/* <p className="text-base text-gray-600 max-w-md">
                         Learn the skills of tomorrow — today! From coding to creativity, our trending online courses help you stay ahead 
                         in a fast-changing world. Interactive lessons, real projects, and 24/7 access.
+                    </p> */}
+
+                    <p className="text-lg md:text-xl opacity-90 leading-relaxed">
+                    Explore engaging lessons and improve your skills with our top online courses. 
+                    Learn anywhere, anytime, and achieve your goals with expert guidance.
                     </p>
                     <button onClick={handleStarted} className="btn btn-primary">Get Started</button>
                 </div>

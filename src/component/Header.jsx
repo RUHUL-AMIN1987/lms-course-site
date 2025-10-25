@@ -1,8 +1,13 @@
-import React from 'react';
+import React, { useContext, useState } from 'react';
 import logoImg from '../assets/logo-light.png'
 import { Link } from 'react-router';
+import { AuthContext } from '../Context/AuthContext';
+
 
 const Header = () => {
+    const result = useContext(AuthContext);
+    console.log(result);
+    const [show, setShow] = useState();
     const Links = (
                     <>
                         <Link to={'/'} className='text-white pr-5'><a>Home</a></Link>
@@ -34,7 +39,12 @@ const Header = () => {
                 </ul>
             </div>
             <div className="navbar-end">
-                <Link className='btn btn-primary' to={"/registration"}>Registration Now</Link>
+                <Link className='btn btn-primary' to={"/registration"}>{<button
+                className="btn btn-primary"
+                onClick={() => setShow(!show)}
+                >
+                {show ? 'Sign In' : 'Sign Up'}
+            </button>}</Link>
             </div>
             </div>
     );

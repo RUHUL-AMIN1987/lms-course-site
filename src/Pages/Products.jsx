@@ -52,14 +52,13 @@ const Products = () => {
 
   return (
     <>
-          <h1 className="mt-20 py-4 text-center text-4xl md:text-5xl font-bold text-primary">
+         <h1 className="mt-10 sm:mt-12 md:mt-16 lg:mt-20 py-3 sm:py-4 text-center text-3xl sm:text-4xl md:text-5xl font-bold text-primary">
             Popular Online Courses
-          </h1>
-      <p className="py-2 sm:py-4 text-center px-4 text-base md:text-lg">
-          Proin ac lobortis arcu, a vestibulum augue. <br className="hidden sm:block" />
-          Vivamus ipsum neque, facilisis vel mollis vitae, mollis nec ante. <br className="hidden sm:block" />
-          Quisque aliquam dictum condim.
-      </p>
+        </h1>
+        <p className="text-base sm:text-lg md:text-xl opacity-90 leading-relaxed text-center">
+            Explore engaging lessons and improve your skills with our top online courses. 
+            Learn anywhere, anytime, and achieve your goals with expert guidance.
+        </p>
       <div className="container mx-auto px-2 sm:px-4 py-6 ">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
           {products.map((product) => (

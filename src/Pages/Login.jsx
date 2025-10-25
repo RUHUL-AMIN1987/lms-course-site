@@ -1,16 +1,20 @@
-import { GoogleAuthProvider, signInWithEmailAndPassword, signInWithPopup, signOut } from 'firebase/auth';
-import React, { useState } from 'react';
+import { GoogleAuthProvider, sendPasswordResetEmail, signInWithEmailAndPassword, signOut } from 'firebase/auth';
+import { useContext, useState } from 'react';
 import { FaEye, FaRegEyeSlash } from 'react-icons/fa';
 import { Link, useNavigate } from 'react-router';
-import { auth } from '../component/Firebess.init';
+import { auth } from '../component/Firebase.init';
 import toast from 'react-hot-toast';
 import { RiGoogleLine } from 'react-icons/ri';
+import { AuthContext } from '../Context/AuthContext';
+// import { AuthContext } from '../Context/AuthContext';
 
 
 
-const googleSignIn = new GoogleAuthProvider();
+// const googleSignIn = new GoogleAuthProvider();
+
 
 const Login = () => {
+    const {popupFun}=useContext(AuthContext);
     const [user, setUser] = useState(null);
     const [show, setShow] = useState(false);
     const navigate = useNavigate();
@@ -21,44 +25,60 @@ const Login = () => {
         const password = e.target.password.value;
         console.log(email, password);
         setLoading(true);
+
         signInWithEmailAndPassword(auth, email, password)
         .then((res) =>{
             console.log(res);
             setUser(res.user);
             toast.success('Login Successfully');
-            // navigate('/my-profile')
         })
         .catch((err) =>{
             console.log(err);
             toast.error(err.message);
         })
-        .finally(() => setLoading(false));
     };
     const handleSignOut = () =>{
         setLoading(true);
         signOut(auth)
         .then(()=>{
             toast.success('Sign Out Successful');
-            setUser(null);
+            setUser();
         })
         .catch((e)=>{
             toast.error(e.message);
         })
-        .finally(() => setLoading(false));
+        // .finally(() => setLoading(false));
     };
     const handleGoogleSignIn = () => {
-    signInWithPopup(auth, googleSignIn)
+        popupFun()
         .then((result) => {
         const loggedUser = result.user;
         setUser(loggedUser);
         toast.success('Sign-in successful');
-        // navigate('/my-profile');
+        navigate('/my-profile');
         })
         .catch((e) => {
         toast.error(e.message);
         });
-       
     };
+    const handleForgotPassword = (e) => {
+            e.preventDefault();
+        const form = e.target.closest('form');
+        const email = form.email.value;
+
+        if (!email) {
+            toast.error('Please enter your email first!');
+            return;
+        }
+
+        sendPasswordResetEmail(auth, email)
+            .then(() => {
+            toast.success('Password reset email sent! Check your inbox.');
+            })
+            .catch((error) => {
+            toast.error(error.message);
+            });
+        };      
     console.log(user);
     return ( 
         <div>
@@ -96,9 +116,21 @@ const Login = () => {
                                     {show ? <FaEye /> : <FaRegEyeSlash />}
                                 </span>
                             </div>
-                            <div><a className="link link-hover">Forgot password?</a></div>
-                            <button className="btn btn-neutral mt-4">Login</button>
-                             <button
+                            <div>
+                                <button
+                                    className="link link-hover"
+                                    onClick={handleForgotPassword}
+                                    type="button"
+                                >
+                                    Forgot password?
+                                </button>
+                            </div>
+                                <button 
+                                    type='submit'
+                                    className="btn btn-neutral mt-4"
+                                >
+                                    Login</button>
+                                <button
                                 type="button"
                                 onClick={handleGoogleSignIn}
                                 className="btn mt-2"
