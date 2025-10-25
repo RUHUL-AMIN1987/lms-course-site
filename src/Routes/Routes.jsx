@@ -7,6 +7,7 @@ import Registration from "../Pages/Registration";
 import Products from "../Pages/Products";
 import CardDetails from "../Pages/CardDetails";
 import MyProfile from "../Pages/MyProfile";
+import PrivateRoute from "../PrivateRoute/PrivateRoute";
 
 
 const router = createBrowserRouter([
@@ -36,7 +37,7 @@ const router = createBrowserRouter([
             },
             {
                 path:"my-profile",
-                Component:MyProfile,
+                element:<PrivateRoute><MyProfile></MyProfile></PrivateRoute>
             },
             {
                 path:"card-details",
@@ -44,8 +45,8 @@ const router = createBrowserRouter([
             },
             {
                 path:"card-details/:id",
-                Component:CardDetails,
                 loader:()=>fetch('/Skill.json'),
+                element:<PrivateRoute><CardDetails></CardDetails></PrivateRoute>
             },
         ]
     },

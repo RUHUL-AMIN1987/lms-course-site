@@ -14,7 +14,7 @@ import { AuthContext } from '../Context/AuthContext';
 
 
 const Login = () => {
-    const {popupFun}=useContext(AuthContext);
+    const {popupFun, resetEmailPassword}=useContext(AuthContext);
     const [user, setUser] = useState(null);
     const [show, setShow] = useState(false);
     const navigate = useNavigate();
@@ -71,7 +71,7 @@ const Login = () => {
             return;
         }
 
-        sendPasswordResetEmail(auth, email)
+        resetEmailPassword(email)
             .then(() => {
             toast.success('Password reset email sent! Check your inbox.');
             })
