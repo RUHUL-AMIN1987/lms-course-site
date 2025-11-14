@@ -112,7 +112,7 @@ const Login = () => {
                                 className="input" 
                                 placeholder="Password" 
                                 />
-                                <span onClick={()=>setShow(!show)} className='absolute right-6 top-4 cursor-pointer'>
+                                <span onClick={()=>setShow(!show)} className='absolute z-5 right-6 top-4 cursor-pointer'>
                                     {show ? <FaEye /> : <FaRegEyeSlash />}
                                 </span>
                             </div>

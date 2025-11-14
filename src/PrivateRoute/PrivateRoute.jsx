@@ -8,7 +8,7 @@ const PrivateRoute = ({ children }) => {
     console.log(user);
 
     if (!user) {
-        // যদি user login না থাকে, login page-এ পাঠাও
+        
         return <Navigate to="/login" replace />;
     }
 

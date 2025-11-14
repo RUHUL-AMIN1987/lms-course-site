@@ -73,7 +73,7 @@ const Registration = () => {
                                             className="input"
                                             placeholder="*******"
                                     />
-                                    <span onClick={()=>setShow(!show)} className='absolute right-6 top-8 cursor-pointer'>
+                                    <span onClick={()=>setShow(!show)} className='absolute z-5 right-6 top-8 cursor-pointer'>
                                         {show ? <FaEye /> : <FaRegEyeSlash />}
                                     </span>
                                 </div>
